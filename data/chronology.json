@@ -148,6 +148,7 @@
   },
   "events": [
     {
+      "id": "philibert-de-bruillard-is-consecrated-bishop",
       "year": 1826,
       "date": "1826-08-06",
       "dateVerified": true,
@@ -159,6 +160,7 @@
       ]
     },
     {
+      "id": "subsistence-crisis-of-the-hungry-forties-reaches",
       "year": 1846,
       "date": "1846",
       "dateVerified": true,
@@ -172,6 +174,7 @@
       ]
     },
     {
+      "id": "two-children-report-an-apparition",
       "year": 1846,
       "date": "1846-09-19",
       "dateVerified": true,
@@ -185,6 +188,7 @@
       ]
     },
     {
+      "id": "spring-is-reported-flowing-at-the-apparition",
       "year": 1846,
       "date": "1846-09-21",
       "dateVerified": false,
@@ -197,6 +201,7 @@
       ]
     },
     {
+      "id": "first-cure-is-reported-and-circulated",
       "year": 1846,
       "date": "1846-11-17",
       "dateVerified": false,
@@ -210,6 +215,7 @@
       ]
     },
     {
+      "id": "bishop-de-bruillard-opens-the-canonical",
       "year": 1847,
       "date": "1847-07-19",
       "dateVerified": true,
@@ -226,6 +232,7 @@
       ]
     },
     {
+      "id": "first-anniversary",
       "year": 1847,
       "date": "1847-09-19",
       "dateVerified": true,
@@ -237,6 +244,7 @@
       ]
     },
     {
+      "id": "episcopal-commission-votes-in-favour",
       "year": 1847,
       "date": "1847-12-13",
       "dateVerified": true,
@@ -252,6 +260,7 @@
       ]
     },
     {
+      "id": "canon-rousselot-publishes-his-report",
       "year": 1848,
       "date": "1848",
       "dateVerified": true,
@@ -268,6 +277,7 @@
       ]
     },
     {
+      "id": "archbishop-of-sens-declares-a-reported-cure",
       "year": 1849,
       "date": "1849-03-04",
       "dateVerified": true,
@@ -282,6 +292,7 @@
       ]
     },
     {
+      "id": "childrens-secrets-are-written-down-and-sent",
       "year": 1851,
       "date": "1851-07",
       "dateVerified": true,
@@ -300,6 +311,7 @@
       ]
     },
     {
+      "id": "bishop-de-bruillard-declares-the-apparition",
       "year": 1851,
       "date": "1851-09-19",
       "dateVerified": true,
@@ -316,6 +328,7 @@
       ]
     },
     {
+      "id": "pastoral-letter",
       "year": 1852,
       "date": "1852-05-01",
       "dateVerified": true,
@@ -330,6 +343,7 @@
       ]
     },
     {
+      "id": "cornerstone-of-the-sanctuary-church-laid",
       "year": 1852,
       "date": "1852-05-25",
       "dateVerified": true,
@@ -343,6 +357,7 @@
       ]
     },
     {
+      "id": "pius-ix-grants-the-new-sanctuary-a-series",
       "year": 1852,
       "date": "1852-08-24 – 1852-09-07",
       "dateVerified": false,
@@ -357,6 +372,7 @@
       ]
     },
     {
+      "id": "indult-for-the-apparition-anniversary",
       "year": 1852,
       "date": "1852-12-02",
       "dateVerified": false,
@@ -371,6 +387,7 @@
       ]
     },
     {
+      "id": "bishop-ginoulhiac-confirms-his-predecessors",
       "year": 1855,
       "date": "1855",
       "dateVerified": false,
@@ -400,6 +417,7 @@
       ]
     },
     {
+      "id": "first-missionaries-of-la-salette-take-their-vows",
       "year": 1858,
       "date": "1858-02-02",
       "dateVerified": true,
@@ -411,6 +429,7 @@
       ]
     },
     {
+      "id": "death-of-maximin-giraud",
       "year": 1875,
       "date": "1875-03-01",
       "dateVerified": true,
@@ -425,6 +444,7 @@
       ]
     },
     {
+      "id": "sanctuary-church-consecrated-as-minor-basilica",
       "year": 1879,
       "date": "1879",
       "dateVerified": true,
@@ -440,6 +460,7 @@
       ]
     },
     {
+      "id": "rome-canonically-approves-the-missionaries",
       "year": 1879,
       "date": "1879-08-18",
       "dateVerified": false,
@@ -471,6 +492,7 @@
       ]
     },
     {
+      "id": "melanie-publishes-her-expanded-secret-at-lecce",
       "year": 1879,
       "date": "1879-11-15",
       "dateVerified": true,
@@ -484,6 +506,7 @@
       ]
     },
     {
+      "id": "holy-office-asks-to-withdraw-the-lecce-booklet",
       "year": 1880,
       "date": "1880-08-08",
       "dateVerified": true,
@@ -497,6 +520,7 @@
       ]
     },
     {
+      "id": "missionaries-spread-beyond-france",
       "year": 1892,
       "date": "1892",
       "dateVerified": true,
@@ -509,6 +533,7 @@
       ]
     },
     {
+      "id": "death-of-melanie-calvat",
       "year": 1904,
       "date": "1904-12-14",
       "dateVerified": false,
@@ -522,6 +547,7 @@
       ]
     },
     {
+      "id": "missionaries-leave-the-shrine-under-the-laws",
       "year": 1905,
       "date": "1905",
       "dateVerified": false,
@@ -559,6 +585,7 @@
       ]
     },
     {
+      "id": "holy-office-decree-on-the-secret",
       "year": 1915,
       "date": "1915-12-21",
       "dateVerified": true,
@@ -570,6 +597,7 @@
       ]
     },
     {
+      "id": "melanies-booklet-is-placed-on-the-index",
       "year": 1923,
       "date": "1923-05-09",
       "dateVerified": true,
@@ -583,6 +611,7 @@
       ]
     },
     {
+      "id": "association-of-the-pilgrims-of-notre-dame",
       "year": 1962,
       "date": "1962",
       "dateVerified": true,
@@ -594,6 +623,7 @@
       ]
     },
     {
+      "id": "our-lady-of-la-salette-entered-in-the-liturgical",
       "year": 2016,
       "date": "2016-03-18",
       "dateVerified": true,
@@ -607,6 +637,7 @@
   ],
   "figures": [
     {
+      "id": "melanie-calvat",
       "name": "Mélanie Calvat",
       "role": "The elder of the two seers; a shepherd girl of Corps, aged 14 at the reported apparition (15 per the Catholic Encyclopedia). Later a religious in and out of several convents in France, England and Italy; author of the expanding versions of her secret culminating in the 1879 Lecce booklet.",
       "dates": "1831–1904",
@@ -617,6 +648,7 @@
       ]
     },
     {
+      "id": "maximin-giraud",
       "name": "Maximin Giraud",
       "role": "The younger seer; a shepherd boy of Corps, aged 11 at the reported apparition. His later life was unsettled — studies and employments taken up and abandoned — and a version of his personal secret was in print by 1873; his letter of 1851 was published in 2002. Died at Corps.",
       "dates": "c. 1835–1875",
@@ -629,6 +661,7 @@
       ]
     },
     {
+      "id": "philibert-de-bruillard",
       "name": "Philibert de Bruillard",
       "role": "Bishop of Grenoble at the time of the reported apparition. Ordered the canonical investigation, issued the doctrinal pronouncement of 19 September 1851 declaring the apparition worthy of belief, and by the pastoral of 1 May 1852 decreed the sanctuary and founded the Missionaries of Our Lady of La Salette.",
       "country": "France",
@@ -639,6 +672,7 @@
       ]
     },
     {
+      "id": "jacques-ginoulhiac",
       "name": "Jacques Ginoulhiac",
       "role": "De Bruillard's successor as Bishop of Grenoble; confirmed the 1851 judgment in 1855 per the sanctuary's account, or 1853 per the congregation's timeline.",
       "country": "France",
@@ -648,6 +682,7 @@
       ]
     },
     {
+      "id": "salvatore-luigi-zola",
       "name": "Salvatore Luigi Zola",
       "role": "Bishop of Lecce; protector of Mélanie in her Italian years and grantor of the imprimatur for her 1879 booklet — the imprimatur of a local ordinary, not an approval by the Holy See.",
       "country": "Italy",
@@ -746,6 +781,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "sanctuary-history",
