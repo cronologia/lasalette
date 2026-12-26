@@ -6,8 +6,8 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/lasalette/",
-    "lastUpdated": "2026-08-06",
-    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparition is recorded here as a REPORTED event: the dataset states who reported what and when, and what the Church ruled and when, citing the ruling document — it never asserts the supernatural claim as fact. Events before 1846 (the subsistence crisis, the diocese of Grenoble under de Bruillard) are CONTEXT for the setting, offered neither as explanation of the report nor as corroboration of it. Reported cures are handled the same way: the datable thing is the ACCOUNT — that a cure was reported, by whom, when it began to circulate, and when the commission or Rousselot's printed report took it up. No cure is recorded as having happened; La Salette has no medical bureau and no cure connected with it carries an act of recognition. Attendance figures are attributed to whoever publishes them and are left unreconciled where they disagree. The two Church judgments this dataset carries are about two different objects — the apparition (approved 1851) and the expanded \"secrets\" (restricted 1915 and 1923) — and are never merged. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome.",
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparition is recorded here as a REPORTED event: the dataset states who reported what and when, and what the Church ruled and when, citing the ruling document — it never asserts the supernatural claim as fact. Events before 1846 (the subsistence crisis, the diocese of Grenoble under de Bruillard) are CONTEXT for the setting, offered neither as explanation of the report nor as corroboration of it. Reported cures are handled the same way: the datable thing is the ACCOUNT — that a cure was reported, by whom, when it began to circulate, and when the commission or Rousselot's printed report took it up. No cure is recorded as having happened. La Salette has no medical bureau, but at least one reported cure was the subject of a bishop's act: the Archbishop of Sens declared it miraculous on 4 March 1849, and that declaration is recorded as his act, not as a finding of this dataset. Attendance figures are attributed to whoever publishes them and are left unreconciled where they disagree. The two Church judgments this dataset carries are about two different objects — the apparition (approved 1851) and the expanded \"secrets\" (restricted 1915 and 1923) — and are never merged. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark. Corrections against primary sources are welcome.",
     "vizChips": [
       {
         "href": "#chronology",
@@ -53,11 +53,13 @@
     },
     {
       "label": "Reported cures",
-      "value": "Cures were claimed at the mountain from the autumn of 1846, and the reports — with the press controversy around them — are what brought Bishop de Bruillard to open the canonical inquiry in July 1847; the commission examined them, and Canon Rousselot printed the case for them in his report to the bishop. That is as far as this dataset goes: it records who reported what and when, and never that a cure occurred. La Salette has no medical bureau and no equivalent of the Lourdes recognition acts — the French Wikipedia article states plainly that the Church made no scientific inquiry into these \"declarations of miracles\" — so no cure connected with the shrine carries a dated act of recognition, and none is recorded here as a fact.",
+      "value": "Cures were claimed at the mountain from the autumn of 1846, and the reports — with the press controversy around them — are what brought Bishop de Bruillard to open the canonical inquiry in July 1847; the commission examined them, and Canon Rousselot printed the case for them in his report to the bishop. That is as far as this dataset goes: it records who reported what and when, and never that a cure occurred. La Salette has no medical bureau. One bishop's act on a cure has been read for this page: on 4 March 1849 the Archbishop of Sens declared a cure reported at Avallon miraculous, after an inquiry that heard witnesses and the physician. Northcote, writing in 1852, says that several others were examined and approved by church authorities, without listing them. The French Wikipedia article states that the Church made no scientific inquiry into these \"declarations of miracles\"; the Sens case shows that at least some were put to a diocesan inquiry that weighed medical evidence.",
       "sources": [
         "frwiki-apparition",
         "rousselot-1848",
-        "cathen-lasalette"
+        "cathen-lasalette",
+        "ullathorne-1854",
+        "northcote-1852"
       ]
     },
     {
@@ -89,11 +91,12 @@
         "when": "1847 – 19 September 1851",
         "who": "Bishop Philibert de Bruillard, with commissions of clergy and theologians",
         "status": "favourable",
-        "outcome": "The bishop appointed a commission to examine the event judicially; the 1910 Catholic Encyclopedia records that it concluded the reality of the apparition should be admitted. After what the sanctuary describes as five years of rigorous investigation, de Bruillard's doctrinal pronouncement of 19 September 1851 declared that the apparition of the Blessed Virgin to the two shepherds bears within itself all the characteristics of truth and that the faithful have good grounds to hold it certain, and authorised the cult. This is the judgment on the apparition, it is diocesan, and it has never been revoked. (The Catholic Encyclopedia instead dates the declaration 16 November 1851; the discrepancy is recorded here, not resolved.)",
+        "outcome": "The bishop appointed a commission to examine the event judicially; the 1910 Catholic Encyclopedia records that it concluded the reality of the apparition should be admitted. After what the sanctuary describes as five years of rigorous investigation, de Bruillard's doctrinal pronouncement of 19 September 1851 judged that the apparition of the Blessed Virgin to the two shepherds \"bears within Itself all the characteristics of truth, and that the faithful have grounds for believing it indubitable and certain\", and authorised the cult. This is the judgment on the apparition, it is diocesan, and it has never been revoked. (The Catholic Encyclopedia instead dates the declaration 16 November 1851, the day on which, according to Rousselot, the pastoral was read in the churches of the diocese.)",
         "sources": [
           "sanctuary-history",
           "wiki-ourlady",
-          "cathen-lasalette"
+          "cathen-lasalette",
+          "rousselot-manuale-1854"
         ]
       },
       {
@@ -162,7 +165,7 @@
       "dateNote": "The crisis is dated to 1845–1847 as a whole; this entry is placed at 1846, the year of the failed harvest that preceded the reported apparition of 19 September.",
       "place": "France and continental Europe",
       "title": "The subsistence crisis of the Hungry Forties reaches its worst year",
-      "text": "Potato blight arrived on the continent in the summer of 1845 and spread within weeks; the cereal harvests failed as well, and food prices reached their peak in the first half of 1847. France recorded roughly ten thousand famine-related deaths — far fewer than Ireland, and still a subsistence crisis of a kind Western Europe would not see again. Historians read the hardship as the main trigger of the political upheaval of 1848. In the Isère, per the French Wikipedia account, cereal production fell sharply and the price of bread doubled. The public message the children reported speaks of spoilt wheat and rotting potatoes; readers have drawn conclusions from that in both directions, and this dataset draws none. The crisis is recorded here as the material condition of the year, not as an explanation of the report and not as corroboration of it.",
+      "text": "Potato blight arrived on the continent in the summer of 1845 and spread within weeks; the cereal harvests failed as well, and food prices reached their peak in the first half of 1847. France counted about ten thousand famine-related deaths, against about a million in Ireland, and the historians cited here place France among the countries where the crisis had \"at most a mild impact\". They report that some historians believe the hardship was the main trigger of the political upheaval of 1848. In the Isère, per the French Wikipedia account, cereal production fell sharply and the price of bread doubled. The public message the children reported speaks of spoilt wheat and rotting potatoes; readers have drawn conclusions from that in both directions, and this dataset draws none. The crisis is recorded here as the material condition of the year, not as an explanation of the report and not as corroboration of it.",
       "sources": [
         "rte-hungry-forties",
         "frwiki-apparition"
@@ -200,23 +203,26 @@
       "dateNote": "The date is the one the French Wikipedia article gives for what it calls the first \"declared miracle\"; the underlying document was not reachable from this session.",
       "place": "Isère, France",
       "title": "The first cure is reported and circulated as a \"declared miracle\"",
-      "text": "A woman who for twenty-two years had walked only on crutches, and had been bedridden for seven, is reported to have walked unaided after prayers were made for her at the site. It is the first of the claims that later brought the bishop to open a formal inquiry. The event dated here is the REPORTING, not a cure: this dataset does not record that anyone was healed. The French Wikipedia article notes of these \"declarations of miracles\" that the Church subjected them to no scientific inquiry — La Salette has no institution equivalent to the Lourdes Medical Bureau, and no cure connected with the shrine carries a separate act of recognition.",
+      "text": "A woman who for twenty-two years had walked only on crutches, and had been bedridden for seven, is reported to have walked unaided after prayers were made for her at the site. It is the first of the claims that later brought the bishop to open a formal inquiry. The event dated here is the REPORTING, not a cure: this dataset does not record that anyone was healed. The French Wikipedia article notes of these \"declarations of miracles\" that the Church subjected them to no scientific inquiry. La Salette has no institution equivalent to the Lourdes Medical Bureau, and no act of recognition for the cure reported here has been located; a different one, reported at Avallon in 1847, was declared miraculous by the Archbishop of Sens on 4 March 1849 after a diocesan inquiry.",
       "sources": [
-        "frwiki-apparition"
+        "frwiki-apparition",
+        "ullathorne-1854"
       ]
     },
     {
       "year": 1847,
       "date": "1847-07-19",
-      "dateVerified": false,
-      "dateNote": "The French Wikipedia article gives 19 July 1847 for the formal opening of the canonical inquiry and 13 December 1847 for the commission's vote. Both are recorded and both stay flagged: the source is tertiary, and the diocesan act itself was not reachable from this session. The sanctuary presents the 1851 judgment as the outcome of five years of inquiry; the Catholic Encyclopedia records only that Bishop de Bruillard appointed a commission, without dates.",
+      "dateVerified": true,
+      "dateNote": "19 July 1847 is given by Northcote in 1852 (pp. 23–24) and by the French Wikipedia article. Ullathorne (1854, p. 113) names no day, but has the bishop act after waiting ten months, which agrees. The diocesan ordinance itself was not read. The sanctuary presents the 1851 judgment as the outcome of five years of inquiry; the Catholic Encyclopedia records only that Bishop de Bruillard appointed a commission, without dates.",
       "place": "Grenoble, France",
       "title": "Bishop de Bruillard opens the canonical investigation",
       "text": "Bishop Philibert de Bruillard of Grenoble orders an investigation of the children's report and appoints a commission of clergy and theologians to examine it judicially. What brought it to this point, on the French Wikipedia's account, was the reported cures and the press controversy around them, not the children's account alone: the commission interrogated the visionaries, the inhabitants and the local clergy, and also examined the cures being reported. The commission concludes, per the Catholic Encyclopedia, that the reality of the apparition should be admitted.",
       "sources": [
         "sanctuary-history",
         "cathen-lasalette",
-        "frwiki-apparition"
+        "frwiki-apparition",
+        "northcote-1852",
+        "ullathorne-1854"
       ]
     },
     {
@@ -233,54 +239,80 @@
     {
       "year": 1847,
       "date": "1847-12-13",
-      "dateVerified": false,
-      "dateNote": "Date from the French Wikipedia article; the commission's own minutes were not reachable from this session.",
+      "dateVerified": true,
+      "dateNote": "Bishop de Bruillard's own pastoral of 19 September 1851 lists the commission's eight sessions, the last on 13 December 1847 (read in the Italian edition of Rousselot's pilgrim manual, 1854, p. 42). Northcote (p. 25) and Ullathorne (p. 114) give the same day. The minutes themselves were not read.",
       "place": "Grenoble, France",
       "title": "The episcopal commission votes in favour of the apparition",
-      "text": "The commission of examiners appointed by Bishop de Bruillard votes, on the French Wikipedia's account, in favour of recognising the apparition — with a single dissenting voice. The vote is advice to the bishop, not a judgment: the diocesan judgment itself would not come for another four years, on 19 September 1851.",
+      "text": "The commission of examiners appointed by Bishop de Bruillard votes, on the French Wikipedia's account, by a majority in favour of recognising the apparition. Ullathorne, writing in 1854, says that some members dissented from the general conclusions, and that the answers to the objections were adopted by \"the great majority of the commission\". The vote is advice to the bishop, not a judgment: the diocesan judgment itself would not come for another four years, on 19 September 1851.",
       "sources": [
-        "frwiki-apparition"
+        "frwiki-apparition",
+        "ullathorne-1854",
+        "northcote-1852",
+        "rousselot-manuale-1854"
       ]
     },
     {
       "year": 1848,
       "date": "1848",
-      "dateVerified": false,
-      "dateNote": "The Google Books catalogue record gives 1848; the French Wikipedia article gives 1849. The disagreement is recorded rather than resolved — the title page could not be read directly, because the Gallica digitization returned 403 to this session's egress.",
+      "dateVerified": true,
+      "dateNote": "1848 is the year in the Google Books catalogue record and in Bishop de Bruillard's own pastoral of 1851, which cites the report as printed at Grenoble in 1848. Northcote says that the February revolution delayed it and that the bishop ordered its publication in the middle of June 1848 (p. 26). The French Wikipedia article gives 1849.",
       "place": "Grenoble, France",
       "title": "Canon Rousselot publishes his report to the bishop — the printed record of the reported cures",
-      "text": "Pierre-Joseph Rousselot (1785–1865), professor of dogmatic theology at Grenoble, member of the commission and the leading advocate of the apparition's reality, published his report to the bishop as La vérité sur l'événement de La Salette du 19 septembre 1846. It is the document in which the cures claimed at the mountain entered the printed record, gathered and argued by a named ecclesiastic who believed them. That is what is dated here: a report about reported cures, by a partisan of the case, addressed to the authority that would judge it. What the cures were, this dataset does not say — the book itself was not readable from this session, and no cure recorded in it carries a Church act of its own.",
+      "text": "Pierre-Joseph Rousselot (1785–1865), professor of dogmatic theology at Grenoble, member of the commission and the leading advocate of the apparition's reality, published his report to the bishop as La vérité sur l'événement de La Salette du 19 septembre 1846. It is the document in which the cures claimed at the mountain entered the printed record, gathered and argued by a named ecclesiastic who believed them. That is what is dated here: a report about reported cures, by a partisan of the case, addressed to the authority that would judge it. What the cures were, this dataset does not say — the book itself has not been read here. The one bishop's act on a cure read for this page, the declaration of the Archbishop of Sens, came later, on 4 March 1849.",
       "sources": [
         "rousselot-1848",
-        "frwiki-apparition"
+        "frwiki-apparition",
+        "rousselot-manuale-1854",
+        "northcote-1852",
+        "ullathorne-1854"
+      ]
+    },
+    {
+      "year": 1849,
+      "date": "1849-03-04",
+      "dateVerified": true,
+      "dateNote": "4 March 1849 is the date on the sentence as Ullathorne prints it (pp. 156–157), and Northcote gives the same day (p. 62). The English Wikipedia article on Mélanie Calvat gives 4 May 1849. The original French act was not read.",
+      "place": "Sens, France",
+      "title": "The Archbishop of Sens declares a reported cure miraculous",
+      "text": "Mellon Jolly, Archbishop of Sens, issues a sentence on a cure reported at Avallon, in his archdiocese, on 21 November 1847, after a novena to Our Lady of La Salette. In Ullathorne's English text it declares that the cure of Antoinette Bollenat \"presents all the conditions and all the characters of a miraculous cure, and constitutes a miracle of the third order\". The sentence cites a commission of inquiry, the questioning of the witnesses and the physician, and a report by a vicar-general. Northcote, writing in 1852, adds that the archbishop refused to pronounce a second Avallon cure miraculous, after the vicar-general argued on medical grounds that it could have been natural. What is recorded here is the declaration: one archbishop's act about one reported cure, two and a half years before the Bishop of Grenoble ruled on the apparition. It is not a judgment on the apparition, and this dataset does not assert that the cure was miraculous.",
+      "sources": [
+        "ullathorne-1854",
+        "northcote-1852",
+        "wiki-melanie"
       ]
     },
     {
       "year": 1851,
       "date": "1851-07",
       "dateVerified": true,
-      "dateNote": "Maximin's text is dated Grenoble, 3 July 1851 and Mélanie's 6 July 1851 (Cor Jesu Sacratissimum, reprinting earlier accounts). Accounts differ on the carriers — canons Gerin and Rousselot in some accounts, vicars-general Melin and Rousselot in others — and the delivery to Pius IX is commonly dated 18 July 1851, a day not verified here against a reachable source.",
+      "dateNote": "Maximin's text is dated Grenoble, 3 July 1851 and Mélanie's 6 July 1851 (Cor Jesu Sacratissimum, which prints both from a book of 2002). The confraternity's manual of 1855 dates the delivery to Pius IX to 18 July 1851 (p. 7, note). On the carriers, Ullathorne (1854, p. 107), who says that both envoys described their mission in letters, names Rousselot and Gerin, the cathedral's parish priest; the account of 1904 reprinted by Cor Jesu Sacratissimum names the vicars-general Melin and Rousselot.",
       "place": "Grenoble, France",
       "title": "The children's secrets are written down and sent to Pius IX",
-      "text": "At the bishop's instance the two seers commit their personal secrets to paper — Maximin's letter is dated Grenoble, 3 July 1851, Mélanie's 6 July 1851 — and the sealed texts are carried to Rome by two envoys of Bishop de Bruillard and delivered to Pope Pius IX in July 1851. Accounts differ on the envoys' identity (canons Gerin and Rousselot, or vicars-general Melin and Rousselot). Neither text was published by the Holy See; Maximin's secret was never published at all.",
+      "text": "At the bishop's instance the two seers commit their personal secrets to paper — Maximin's letter is dated Grenoble, 3 July 1851, Mélanie's 6 July 1851 — and the sealed texts are carried to Rome by two envoys of Bishop de Bruillard and delivered to Pope Pius IX in July 1851. Ullathorne, in 1854, names the envoys as Rousselot and Gerin; a later account has the vicars-general Melin and Rousselot. The Holy See did not publish either text, but both reached print. A version of Maximin's secret in seven points stands in Zanetti's Italian book of 1873, which takes it from earlier Belgian and French publications; it is not the same text as the letter of 3 July 1851. The two letters of 1851 were published in 2002 in a book by René Laurentin and Michel Corteville. The 1910 Catholic Encyclopedia's statement that Maximin's secret \"was never published\" is therefore out of date.",
       "sources": [
         "cjs-secrets",
         "cathen-lasalette",
-        "wiki-ourlady"
+        "wiki-ourlady",
+        "ullathorne-1854",
+        "manual-confraternity-1855",
+        "zanetti-1873",
+        "frwiki-apparition"
       ]
     },
     {
       "year": 1851,
       "date": "1851-09-19",
       "dateVerified": true,
-      "dateNote": "The doctrinal pronouncement is dated 19 September 1851 (sanctuary, Missionaries, Wikipedia). The 1910 Catholic Encyclopedia instead gives 16 November 1851 — read here as the date the mandement was published and read in the diocese's churches; the disagreement is recorded, not resolved.",
+      "dateNote": "The pastoral is dated 19 September 1851 (sanctuary, Missionaries, Wikipedia). Rousselot's pilgrim manual (Italian edition, 1854, p. 6) says that it was read on 16 November 1851 in all six hundred churches of the diocese, which accounts for the date in the 1910 Catholic Encyclopedia. The account of 1904 reprinted by Cor Jesu Sacratissimum puts the first reading on 10 November.",
       "place": "Grenoble, France",
       "title": "Bishop de Bruillard declares the apparition worthy of belief",
-      "text": "Five years to the day after the reported event, Bishop Philibert de Bruillard issues his doctrinal pronouncement: the apparition of the Blessed Virgin to the two shepherds on 19 September 1846 \"bears within itself all the characteristics of truth\", and the faithful are justified in believing it certain. This is the key diocesan approval document; the Catholic Encyclopedia dates the declaration 16 November 1851, a discrepancy recorded here rather than resolved.",
+      "text": "Five years to the day after the reported event, Bishop Philibert de Bruillard issues his doctrinal pronouncement: the apparition of the Blessed Virgin to the two shepherds on 19 September 1846 \"bears within itself all the characteristics of truth\", and the faithful are justified in believing it certain. This is the key diocesan approval document. According to Rousselot it was read in the churches of the diocese on 16 November 1851, the date the Catholic Encyclopedia gives for the declaration.",
       "sources": [
         "sanctuary-history",
         "wiki-ourlady",
-        "cathen-lasalette"
+        "cathen-lasalette",
+        "rousselot-manuale-1854",
+        "cjs-secrets"
       ]
     },
     {
@@ -303,10 +335,11 @@
       "dateVerified": true,
       "place": "La Salette-Fallavaux, France",
       "title": "Cornerstone of the sanctuary church laid on the mountain",
-      "text": "The first stone of the church is laid on the apparition site at about 1,800 m altitude, before a large assembly of the faithful; the building was completed in 1865.",
+      "text": "The first stone of the church is laid on the apparition site at about 1,800 m altitude, before a large assembly of the faithful. On the French Wikipedia's account the central part was finished in 1865 and construction ended in 1879, while the ten side chapels seen today were built only from 1894.",
       "sources": [
         "cathen-lasalette",
-        "frwiki-ndls"
+        "frwiki-ndls",
+        "frwiki-sanctuaire"
       ]
     },
     {
@@ -341,12 +374,29 @@
       "year": 1855,
       "date": "1855",
       "dateVerified": false,
-      "dateNote": "Only the year is given by the source cited (the sanctuary's own history page); the date of Bishop Ginoulhiac's confirming statement was not verified against a reachable primary document.",
+      "dateNote": "The sanctuary's history page gives 1855; the congregation's own timeline gives 1853. Neither gives a day, and no primary document was read, so it is not established whether the two describe the same statement.",
       "place": "Grenoble, France",
       "title": "Bishop Ginoulhiac confirms his predecessor's judgment",
       "text": "Jacques Ginoulhiac, de Bruillard's successor as Bishop of Grenoble, confirms the 1851 decision, stating — per the sanctuary's account — that \"the task of the shepherds is complete; that of the Church begins.\"",
       "sources": [
-        "sanctuary-history"
+        "sanctuary-history",
+        "msla-history"
+      ],
+      "dateClaims": [
+        {
+          "year": 1853,
+          "by": "The Missionaries' own timeline",
+          "sources": [
+            "msla-history"
+          ]
+        },
+        {
+          "year": 1855,
+          "by": "The sanctuary's history page",
+          "sources": [
+            "sanctuary-history"
+          ]
+        }
       ]
     },
     {
@@ -355,7 +405,7 @@
       "dateVerified": true,
       "place": "Grenoble, France",
       "title": "The first Missionaries of La Salette take their vows",
-      "text": "Fathers Albertin, Archier, Berlioz, Basson, Buisson and Petit took their first vows in the bishop's chapel, six years after the pastoral that created the body of diocesan missionaries. Their perpetual vows came in 1879, the same year Rome approved the Institute. Dates from the congregation's own timeline.",
+      "text": "Fathers Albertin, Archier, Berlioz, Basson, Buisson and Petit took their first vows in the bishop's chapel, six years after the pastoral that created the body of diocesan missionaries. The first perpetual vows came in 1879, taken by Fathers Archier, Buisson, Henri Berthier, Jean Berthier, Perrin and Chapuy, the year in which the same timeline places Rome's approval of the Institute. Dates from the congregation's own timeline.",
       "sources": [
         "msla-history"
       ]
@@ -366,10 +416,12 @@
       "dateVerified": true,
       "place": "Corps, France",
       "title": "Death of Maximin Giraud",
-      "text": "Maximin Giraud, who after unsettled years of study and odd employments had returned to his native Corps, dies there aged about 39. His personal secret was never published.",
+      "text": "Maximin Giraud, who after unsettled years of study and odd employments had returned to his native Corps, dies there aged about 39. A version of his personal secret was in print by 1873, and his letter of 1851 was published in 2002.",
       "sources": [
         "cathen-lasalette",
-        "wiki-ourlady"
+        "wiki-ourlady",
+        "zanetti-1873",
+        "cjs-secrets"
       ]
     },
     {
@@ -379,7 +431,7 @@
       "dateNote": "Sources disagree on the day and even the month. The French Wikipedia articles give 20 August 1879 for the consecration and the crowning; the English article gives 21 August 1879 for the canonical coronation granted by Leo XIII; the congregation's own timeline places the crowning and consecration on 20–21 April 1879 and dates 18 August 1879 to the canonical approval of the Institute — a different act. The disagreement is recorded, not resolved: only the year is treated as verified.",
       "place": "La Salette-Fallavaux, France",
       "title": "The sanctuary church is consecrated and made a minor basilica",
-      "text": "The church on the apparition site — begun in 1852 and finished after nearly three decades of building at 1,800 m — is officially consecrated and raised to the rank of minor basilica, and at the same ceremony the statue of Our Lady of La Salette receives a canonical coronation granted by Leo XIII. Cardinal Guibert, Archbishop of Paris, presided, according to the French Wikipedia account.",
+      "text": "The church on the apparition site — begun in 1852 at 1,800 m and, on the French Wikipedia's account, finished in 1879 apart from side chapels added from 1894 — is officially consecrated and raised to the rank of minor basilica, and at the same ceremony the statue of Our Lady of La Salette receives a canonical coronation granted by Leo XIII. Cardinal Guibert, Archbishop of Paris, presided, according to the French Wikipedia account.",
       "sources": [
         "frwiki-ndls",
         "frwiki-sanctuaire",
@@ -391,12 +443,31 @@
       "year": 1879,
       "date": "1879-08-18",
       "dateVerified": false,
-      "dateNote": "The congregation's own timeline gives 18 August 1879 for the canonical approval of the Institute; the Roman decree itself was not reachable from this session.",
+      "dateNote": "The congregation's own timeline gives 18 August 1879, and the French Wikipedia article also has Leo XIII recognise the congregation in 1879. The Catholic Encyclopedia's article on the Missionaries says instead that Rome approved the Institute in May 1890. The Roman decree itself was not read.",
       "place": "Rome",
       "title": "Rome canonically approves the Missionaries of Our Lady of La Salette",
       "text": "The Institute founded by de Bruillard's pastoral of 1852 as a body of diocesan missionaries was canonically approved by Rome, per the congregation's own timeline, on 18 August 1879. This is a Roman act about a religious institute — its constitutions and its existence — and not a judgment on the apparition, which Rome has never ruled on. The two must not be read into one another.",
       "sources": [
-        "msla-history"
+        "msla-history",
+        "frwiki-ndls",
+        "cathen-missionaries"
+      ],
+      "dateClaims": [
+        {
+          "year": 1879,
+          "by": "The Missionaries' own timeline and the French Wikipedia article",
+          "sources": [
+            "msla-history",
+            "frwiki-ndls"
+          ]
+        },
+        {
+          "year": 1890,
+          "by": "The Catholic Encyclopedia's article on the Missionaries",
+          "sources": [
+            "cathen-missionaries"
+          ]
+        }
       ]
     },
     {
@@ -414,14 +485,15 @@
     },
     {
       "year": 1880,
-      "date": "1880-08",
-      "dateVerified": false,
-      "dateNote": "August 1880 per the Caterini letter as reported by the Wikipedia biography of Mélanie Calvat; the letter itself was not reachable and its exact date is not verified here.",
+      "date": "1880-08-08",
+      "dateVerified": true,
+      "dateNote": "8 August 1880 is the date on the letter as Léon Bloy prints it, in French, in Celle qui pleure (1908, ch. XXII). Bloy was a partisan of Mélanie's secret, and prints the letter to argue that it was private correspondence, published in a cut version, and not a condemnation. The Wikipedia biography of Mélanie Calvat gives August 1880. The original was not read.",
       "place": "Rome, Italy",
       "title": "The Holy Office asks that the Lecce booklet be withdrawn",
       "text": "After the Bishop of Troyes denounces the Lecce publication, Cardinal Prospero Caterini of the Holy Office writes — per the accounts cited — that the Holy Office is displeased with the book and wishes copies withdrawn from circulation. This is a disciplinary reaction to the expanded secret, not a revocation of the 1851 approval of the apparition.",
       "sources": [
-        "wiki-melanie"
+        "wiki-melanie",
+        "bloy-1908"
       ]
     },
     {
@@ -453,12 +525,37 @@
       "year": 1905,
       "date": "1905",
       "dateVerified": false,
-      "dateNote": "The French Wikipedia article dates the expulsion to the separation of Church and State (law of 9 December 1905) without giving a day for the shrine itself, and gives 1943 for the congregation's permanent return.",
+      "dateNote": "Sources disagree on the year. The French Wikipedia article ties the expulsion to the laws of 1905, without giving a day for the shrine itself. The 1910 Catholic Encyclopedia says that diocesan priests replaced the Missionaries in 1891. The congregation's own timeline has its General Council choose exile in Belgium in 1900. The permanent return, in 1943, is in the French Wikipedia article and in the congregation's timeline.",
       "place": "La Salette-Fallavaux, France",
-      "title": "The congregation is expelled from the shrine under the separation laws",
-      "text": "Under France's separation of Church and State the religious community was put out of the sanctuary and diocesan priests served it in their place. The Missionaries came back after the First World War and permanently in 1943. New roads in the 1960s made the mountain reachable for coach pilgrimages — and three coach crashes on the Laffrey descent, in 1973, 1975 and 2007, killed ninety-eight people between them.",
+      "title": "The Missionaries leave the shrine under the laws against religious congregations",
+      "text": "Under French laws against religious congregations the community had to leave the sanctuary, and diocesan priests served it in their place. The Catholic Encyclopedia places this in 1891 and the French Wikipedia in 1905, while the congregation's timeline records only its General Council's choice of exile, in 1900; the event is set here at the year of the separation of Church and State. The Missionaries came back after the First World War and permanently in 1943. New roads in the 1960s made the mountain reachable for coach pilgrimages — and three coach crashes on the Laffrey descent, in 1973, 1975 and 2007, killed ninety-eight people between them.",
       "sources": [
-        "frwiki-sanctuaire"
+        "frwiki-sanctuaire",
+        "cathen-lasalette",
+        "msla-history"
+      ],
+      "dateClaims": [
+        {
+          "year": 1891,
+          "by": "The 1910 Catholic Encyclopedia: diocesan priests replace the Missionaries",
+          "sources": [
+            "cathen-lasalette"
+          ]
+        },
+        {
+          "year": 1900,
+          "by": "The Missionaries' own timeline: the General Council chooses exile",
+          "sources": [
+            "msla-history"
+          ]
+        },
+        {
+          "year": 1905,
+          "by": "The French Wikipedia article: expulsion under the laws of 1905",
+          "sources": [
+            "frwiki-sanctuaire"
+          ]
+        }
       ]
     },
     {
@@ -521,12 +618,14 @@
     },
     {
       "name": "Maximin Giraud",
-      "role": "The younger seer; a shepherd boy of Corps, aged 11 at the reported apparition. His later life was unsettled — studies and employments taken up and abandoned — and his personal secret was never published. Died at Corps.",
+      "role": "The younger seer; a shepherd boy of Corps, aged 11 at the reported apparition. His later life was unsettled — studies and employments taken up and abandoned — and a version of his personal secret was in print by 1873; his letter of 1851 was published in 2002. Died at Corps.",
       "dates": "c. 1835–1875",
       "country": "France",
       "sources": [
         "cathen-lasalette",
-        "wiki-ourlady"
+        "wiki-ourlady",
+        "zanetti-1873",
+        "cjs-secrets"
       ]
     },
     {
@@ -541,10 +640,11 @@
     },
     {
       "name": "Jacques Ginoulhiac",
-      "role": "De Bruillard's successor as Bishop of Grenoble; confirmed the 1851 judgment in 1855, per the sanctuary's account.",
+      "role": "De Bruillard's successor as Bishop of Grenoble; confirmed the 1851 judgment in 1855 per the sanctuary's account, or 1853 per the congregation's timeline.",
       "country": "France",
       "sources": [
-        "sanctuary-history"
+        "sanctuary-history",
+        "msla-history"
       ]
     },
     {
@@ -561,21 +661,23 @@
       "name": "Missionaries of Our Lady of La Salette",
       "founded": "1852",
       "place": "Grenoble, France",
-      "relation": "Congregation of priests founded by Bishop de Bruillard's pastoral of 1 May 1852 to serve the sanctuary's pilgrims and spread the message the children reported; per the congregation's own timeline it was canonically approved by Rome on 18 August 1879. It is the shrine-serving institution, not a party to the secrets controversy.",
+      "relation": "Congregation of priests founded by Bishop de Bruillard's pastoral of 1 May 1852 to serve the sanctuary's pilgrims and spread the message the children reported; per the congregation's own timeline it was canonically approved by Rome on 18 August 1879, while the Catholic Encyclopedia says May 1890. It is the shrine-serving institution, not a party to the secrets controversy.",
       "sources": [
         "msla-history",
-        "wiki-ourlady"
+        "wiki-ourlady",
+        "cathen-missionaries"
       ]
     },
     {
       "name": "Sanctuary of Our Lady of La Salette",
       "founded": "1852",
       "place": "La Salette-Fallavaux, France",
-      "relation": "The shrine decreed by de Bruillard's 1852 pastoral on the apparition site; church begun 1852, completed 1865, consecrated and made a minor basilica in 1879. Its official history page is a preferred primary source for this dataset's institutional dates.",
+      "relation": "The shrine decreed by de Bruillard's 1852 pastoral on the apparition site; church begun in 1852, its central part finished in 1865 according to the French Wikipedia, consecrated and made a minor basilica in 1879. Its official history page is a preferred primary source for this dataset's institutional dates.",
       "sources": [
         "sanctuary-history",
         "frwiki-ndls",
-        "cathen-lasalette"
+        "cathen-lasalette",
+        "frwiki-sanctuaire"
       ]
     }
   ],
@@ -584,7 +686,7 @@
     "items": [
       {
         "title": "Approved for pilgrimage is not the same as approved as an apparition — and that is the Church's rule, not this page's",
-        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and art. 23 makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which art. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder says so in his own words and marks the rung favourable — Lourdes 1862 and La Salette 1851 are quoted verbatim, Fátima 1930 is cited to its pastoral letter. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
+        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and no. 23 of its Part I makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which no. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder on that apparition's page gives the ruling in the bishop's own words. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
         "sources": [
           "ddf-norms-2024"
         ]
@@ -634,10 +736,12 @@
       },
       {
         "title": "A reported cure ≠ a recognized miracle",
-        "text": "The cures claimed at La Salette are part of this record in exactly one way: as REPORTS. The event dated is the reporting — who claimed a cure, when the claim began to circulate, and when the commission or Canon Rousselot's printed report took it up. No cure is recorded as having happened, and no beneficiary is named in a title. Nor is there a recognition act to record: unlike Lourdes, La Salette has no medical bureau and no bishop's declaration that a named cure is miraculous. The cures were part of the evidence the diocesan judgment of 1851 weighed; they are not themselves approved miracles, and the 1851 judgment is about the apparition, not about them.",
+        "text": "The cures claimed at La Salette are part of this record as REPORTS. The event dated is the reporting — who claimed a cure, when the claim began to circulate, and when the commission or Canon Rousselot's printed report took it up. No cure is recorded as having happened, and no beneficiary is named in a title. A bishop's act on a cure is a different thing, and it is dated separately. La Salette has no medical bureau, but at least one reported cure was judged by a bishop: on 4 March 1849 the Archbishop of Sens declared that a cure reported at Avallon \"presents all the conditions and all the characters of a miraculous cure\". That is his judgment, recorded under his name; this dataset neither adopts nor disputes it. The reported cures were part of the evidence that the diocesan judgment of 1851 weighed, but that judgment is about the apparition, not about them.",
         "sources": [
           "frwiki-apparition",
-          "rousselot-1848"
+          "rousselot-1848",
+          "ullathorne-1854",
+          "northcote-1852"
         ]
       }
     ]
@@ -680,7 +784,7 @@
       "title": "La Salette",
       "url": "https://www.newadvent.org/cathen/09008b.htm",
       "publisher": "The Catholic Encyclopedia via New Advent (1910)",
-      "publisherNote": "A 1910 Catholic reference work: careful on dates but a century old, and it dates the 1851 declaration 16 November where later sources give 19 September.",
+      "publisherNote": "A 1910 Catholic reference work: careful on dates but a century old, and it gives for the 1851 declaration the day the pastoral was read in the churches, 16 November, not its date of 19 September. Its statement that Maximin's secret was never published was overtaken by the book of 2002.",
       "type": "encyclopedia"
     },
     {
@@ -712,7 +816,7 @@
       "title": "Mélanie Calvat and Our Lady of La Salette — Part III: The Secrets of La Salette",
       "url": "https://corjesusacratissimum.org/2012/07/melanie-calvat-and-our-lady-of-la-salette-part-iii-the-secrets-of-la-salette/",
       "publisher": "Cor Jesu Sacratissimum",
-      "publisherNote": "Devotional site sympathetic to Mélanie's cause — labeled as such; used for the July 1851 writing dates and carrier names it reprints from earlier accounts.",
+      "publisherNote": "Devotional site sympathetic to Mélanie's cause — labeled as such; used for the carrier names it reprints from an account of 1904, and for its English translation of the two letters of July 1851, taken from the book of René Laurentin and Michel Corteville (2002).",
       "type": "analysis"
     },
     {
@@ -744,7 +848,7 @@
       "title": "Apparition mariale de La Salette",
       "url": "https://fr.wikipedia.org/wiki/Apparition_mariale_de_La_Salette",
       "publisher": "Wikipédia (fr)",
-      "publisherNote": "Tertiary source, used provisionally for the inquiry dates of 1847, the spring, and the reported cures of 1846–47 — including its own observation that the Church never subjected those cures to a scientific inquiry. The diocesan archives of Grenoble were not reachable from this session and should replace it.",
+      "publisherNote": "Tertiary source, used provisionally for the spring, the reported cures of 1846–47 and the majority vote of 1847 — including its own observation that the Church never subjected those cures to a scientific inquiry, which the Sens inquiry of 1848–49 qualifies. The diocesan archives of Grenoble were not reachable from this session and should replace it.",
       "type": "encyclopedia"
     },
     {
@@ -752,7 +856,7 @@
       "title": "Sanctuaire de Notre-Dame de La Salette",
       "url": "https://fr.wikipedia.org/wiki/Sanctuaire_de_Notre-Dame_de_La_Salette",
       "publisher": "Wikipédia (fr)",
-      "publisherNote": "Tertiary source, used provisionally for the shrine's twentieth-century history and for one of the two circulating annual attendance figures. The sanctuary publishes no audited count of its own that this session could find.",
+      "publisherNote": "Tertiary source, used provisionally for the building dates of the church, for the shrine's twentieth-century history and for one of the two circulating annual attendance figures. The sanctuary publishes no audited count of its own that this session could find.",
       "type": "encyclopedia"
     },
     {
@@ -765,10 +869,10 @@
     },
     {
       "id": "ullathorne-1854",
-      "title": "The Holy Mountain of La Salette: A Pilgrimage of the Year 1854 (London: Richardson and Son, 1854), ch. XI \"Rome and La Salette\", pp. 125–127",
+      "title": "The Holy Mountain of La Salette: A Pilgrimage of the Year 1854 (London: Richardson and Son, 1854)",
       "url": "https://archive.org/details/holymountainlas00ullagoog",
       "publisher": "William Bernard Ullathorne, Bishop of Birmingham / Internet Archive scan",
-      "publisherNote": "Near-contemporary devotional account by an English bishop who visited La Salette in 1854 and interviewed both seers; sympathetic to the apparition and explicit about it. Cited here for its chapter XI, which enumerates nine Roman acts of 1852 by their kind and date, and which opens by stating that the Holy See had not pronounced on the fact of the apparition — a denial from a witness whose interest ran the other way. The individual rescripts, briefs and the indult have not been read here in their own text: they predate both Acta Sanctae Sedis (1865) and Acta Apostolicae Sedis (1909), so the Holy See's online act archives cannot contain them, and no other transcription was reached from this session. The full text was read from the Internet Archive scan (Google-digitized copy, holymountainlas00ullagoog).",
+      "publisherNote": "Near-contemporary devotional account by an English bishop who visited La Salette in 1854 and interviewed both seers; sympathetic to the apparition and explicit about it. Cited here for the inquiry of 1847 (pp. 113–114), the envoys of 1851 (p. 107), the sentence of the Archbishop of Sens of 4 March 1849, printed in English (pp. 156–157), and its chapter XI, \"Rome and La Salette\" (pp. 125–127), which enumerates nine Roman acts of 1852 by their kind and date, and which opens by stating that the Holy See had not pronounced on the fact of the apparition — a denial from a witness whose interest ran the other way. The individual rescripts, briefs and the indult have not been read here in their own text: they predate both Acta Sanctae Sedis (1865) and Acta Apostolicae Sedis (1909), so the Holy See's online act archives cannot contain them, and no other transcription was reached from this session. The full text was read from the Internet Archive scan (Google-digitized copy, holymountainlas00ullagoog).",
       "type": "book"
     },
     {
@@ -784,7 +888,7 @@
       "title": "Manual of the Confraternity of La Salette (1855)",
       "url": "https://archive.org/details/ManualOfTheConfraternityOfLaSalette",
       "publisher": "Confraternity of La Salette",
-      "publisherNote": "A devotional manual issued by the confraternity itself, read in full from the Internet Archive scan. Cited for two things it supplies that Ullathorne does not: it restates the year of the December indult explicitly — “by an Indult of the 2nd of December, 1852” (p. 63) — and it gives a second sympathetic account of Rome's silence, at p. 62. Its position is weaker than Ullathorne's and is quoted as such: having said Rome “did not pronounce that final decision which brings all discussions to a close”, it goes on to claim that “Rome is therefore with us, having implicitly sanctioned everything that has been done by the Bishop of Grenoble”. That inference is the confraternity's own.",
+      "publisherNote": "A devotional manual issued by the confraternity itself, read in full from the Internet Archive scan. Cited for three things it supplies that Ullathorne does not: it dates the delivery of the children's letters to Pius IX to 18 July 1851 (p. 7, note); it restates the year of the December indult explicitly — “by an Indult of the 2nd of December, 1852” (p. 63) — and it gives a second sympathetic account of Rome's silence, at p. 62. Its position is weaker than Ullathorne's and is quoted as such: having said Rome “did not pronounce that final decision which brings all discussions to a close”, it goes on to claim that “Rome is therefore with us, having implicitly sanctioned everything that has been done by the Bishop of Grenoble”. That inference is the confraternity's own.",
       "type": "book"
     },
     {
@@ -794,6 +898,46 @@
       "publisher": "Giuseppe Petrocchi",
       "publisherNote": "An Italian devotional history, read in full from the Internet Archive scan. Cited as an independent nineteenth-century list of the same Roman acts, which it dates differently in one place, and for its rendering of the December indult's formula — “per celebrare con officio solenne la memoria della madre di Dio apparsa in forma umana alla Salette”. Like Ullathorne he declines the inference the acts invite: “Certo non osiamo asserire che queste dimostrazioni facciano del fatto della Salette un articolo di fede.”",
       "type": "book"
+    },
+    {
+      "id": "northcote-1852",
+      "title": "A Pilgrimage to La Salette; or, A Critical Examination of All the Facts Connected with the Alleged Apparition of the Blessed Virgin to Two Children on the Mountain of La Salette, on September 19, 1846 (London: Burns and Lambert, 1852)",
+      "url": "https://archive.org/details/APilgrimageToLaSalette",
+      "publisher": "J. Spencer Northcote / Internet Archive scan",
+      "publisherNote": "Near-contemporary account by an English Catholic writer who visited the mountain and defends the apparition; sympathetic. Cited for the dates of the inquiry of 1847 and the publication of Rousselot's report (pp. 23–26), and for the two Avallon cures put to the Archbishop of Sens, one refused and one declared miraculous (pp. 58–62). Those pages were read in the machine-recognised text of the scan.",
+      "type": "book"
+    },
+    {
+      "id": "rousselot-manuale-1854",
+      "title": "Manuale del pellegrino a Nostra Signora di La Salette (Modena: Carlo Vincenzi, 1854)",
+      "url": "https://archive.org/details/bub_gb_ipMnF-iMgtcC",
+      "publisher": "Pierre-Joseph Rousselot / Internet Archive scan",
+      "publisherNote": "Italian edition of the pilgrim manual by the canon of Grenoble who was the apparition's leading advocate. Cited for the day the pastoral was read in the churches (p. 6) and for its Italian text of Bishop de Bruillard's pastoral of 19 September 1851, which lists the commission's sessions and cites the report of 1848 (p. 42). Those pages were read in the machine-recognised text of the scan.",
+      "type": "book"
+    },
+    {
+      "id": "zanetti-1873",
+      "title": "I segreti della Salette considerati in rapporto al presente ed all'avvenire (1873)",
+      "url": "https://archive.org/details/bub_gb_-j1VUVxDtYkC",
+      "publisher": "Filippo Zanetti / Internet Archive scan",
+      "publisherNote": "An Italian book that reads the secrets as prophecy; partisan. Cited only as evidence that a version of Maximin's secret, in seven points, was in print by 1873, taken from earlier publications in Belgium and France. It is not evidence of what Maximin wrote in 1851.",
+      "type": "book"
+    },
+    {
+      "id": "bloy-1908",
+      "title": "Celle qui pleure (Notre Dame de la Salette) (Paris: Mercure de France, 1908), ch. XXII « Affaire Caterini »",
+      "url": "https://www.gutenberg.org/ebooks/67052",
+      "publisher": "Léon Bloy / Project Gutenberg",
+      "publisherNote": "A polemic by a French Catholic writer in defence of Mélanie and her secret; partisan. Cited for its French text of Cardinal Caterini's letter, dated Rome, 8 August 1880. His claims about why the letter was written and how it was published are his own.",
+      "type": "book"
+    },
+    {
+      "id": "cathen-missionaries",
+      "title": "Missionaries of La Salette",
+      "url": "https://www.catholic.com/encyclopedia/missionaries-of-la-salette",
+      "publisher": "The Catholic Encyclopedia via Catholic Answers",
+      "publisherNote": "An early twentieth-century Catholic reference work. Cited for its date for Rome's approval of the Institute, May 1890, which differs from the congregation's own.",
+      "type": "encyclopedia"
     }
   ]
 }

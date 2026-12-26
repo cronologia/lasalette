@@ -43,6 +43,8 @@ zero with a positive control).
 - Jacques Ginoulhiac (his successor)
 - Salvatore Luigi Zola (Bishop of Lecce; also "Mgr Zola")
 - Prospero Caterini (Holy Office cardinal, 1880 letter)
+- Mellon Jolly (Archbishop of Sens, 1849 declaration on the Avallon cure; also
+  "Mgr Jolly") / Antoinette Bollenat (the person concerned)
 
 ## Terms known to mislead
 
