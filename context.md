@@ -22,8 +22,8 @@ The chronology runs 1826–2016. It is not only the apparition and the judgments
   commission's vote; Rousselot's printed report; the first vows of the
   Missionaries (1858), Rome's canonical approval of the Institute (1879), the
   consecration and crowning of the basilica (1879), the congregation's spread
-  from 1879/1892 onwards, the expulsion (1891, around 1900 or 1905, depending
-  on the source) and the return in 1943, the Pilgrims' Association (1962), and the attendance figures
+  from 1879/1892 onwards, the expulsion (1891 or 1905, depending on the
+  source; the congregation dates only its choice of exile, 1900) and the return in 1943, the Pilgrims' Association (1962), and the attendance figures
   as published.
 
 ## How reported miracles are handled (core#71)
