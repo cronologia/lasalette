@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "https://books.google.com/books/about/La_v%C3%A9rit%C3%A9_sur_l_%C3%A9v%C3%A8nement_de_La_Sale.html?id=utrDKCFLydgC": {
       "refId": "rousselot-1848",
@@ -49,6 +49,18 @@
       "archiveUrl": "https://web.archive.org/web/20260511142100/https://lasalette.cef.fr/en/history/",
       "timestamp": "20260511142100",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.catholic.com/encyclopedia/missionaries-of-la-salette": {
+      "refId": "cathen-missionaries",
+      "archiveUrl": "https://web.archive.org/web/20260719031111/https://www.catholic.com/encyclopedia/missionaries-of-la-salette",
+      "timestamp": "20260719031111",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.gutenberg.org/ebooks/67052": {
+      "refId": "bloy-1908",
+      "archiveUrl": "https://web.archive.org/web/20260411150224/https://gutenberg.org/ebooks/67052",
+      "timestamp": "20260411150224",
+      "checkedAt": "2026-12-26"
     },
     "https://www.lasalette.info/mission/history-of-congregation": {
       "refId": "msla-history",

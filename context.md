@@ -22,28 +22,37 @@ The chronology runs 1826–2016. It is not only the apparition and the judgments
   commission's vote; Rousselot's printed report; the first vows of the
   Missionaries (1858), Rome's canonical approval of the Institute (1879), the
   consecration and crowning of the basilica (1879), the congregation's spread
-  from 1879/1892 onwards, the expulsion under the separation laws and the
-  return in 1943, the Pilgrims' Association (1962), and the attendance figures
+  from 1879/1892 onwards, the expulsion (1891, around 1900 or 1905, depending
+  on the source) and the return in 1943, the Pilgrims' Association (1962), and the attendance figures
   as published.
 
 ## How reported miracles are handled (core#71)
 
-**A miracle is a claim, not an event.** Only the ACCOUNT is datable here, and
-there is no recognition act to date:
+**A miracle is a claim, not an event.** What is datable here is the ACCOUNT,
+and, where a bishop ruled on a cure, his ACT:
 
 - The datable thing is the **reporting** — who claimed a cure, when the claim
   began to circulate, when the commission took it up, and when Rousselot put it
   in print. Titles name the reporter or the reporting, **never** a beneficiary:
   "The first cure is reported and circulated as a 'declared miracle'", never
   "N was cured". No cure is recorded as having happened.
-- **There is no recognition act at La Salette.** Unlike Lourdes there is no
-  medical bureau and no bishop's declaration that a named cure is miraculous;
-  the French Wikipedia article states that the Church subjected these
-  "declarations of miracles" to no scientific inquiry. The cures were part of
-  the evidence the 1851 diocesan judgment weighed; they are not themselves
-  approved miracles, and the 1851 judgment is about the apparition.
-- **Cures get no approval-ladder rungs.** The six rungs are judgments on the
-  apparition, on the cult and on the secrets, and stay exactly as they are.
+- **At least one recognition act exists.** On 4 March 1849 Mellon Jolly,
+  Archbishop of Sens, declared that the cure of Antoinette Bollenat (Avallon,
+  21 November 1847) "presents all the conditions and all the characters of a
+  miraculous cure, and constitutes a miracle of the third order" (Ullathorne
+  1854, pp. 156–157; Northcote 1852, p. 62). It is recorded as an event titled
+  by the act, attributed to the archbishop. He refused a second Avallon cure.
+  Northcote (p. 65) says several others were approved, without listing them, so
+  **never write that no cure was recognised, nor that this was the only one.**
+  An earlier version of this file stated the opposite as a rule; it was wrong.
+- La Salette has no medical bureau. The French Wikipedia line that the Church
+  made no scientific inquiry into the "declarations of miracles" is attributed
+  to it and qualified by the Sens inquiry.
+- The reported cures were part of the evidence the 1851 diocesan judgment
+  weighed; that judgment is about the apparition, not about them.
+- **Cures have no approval-ladder rungs.** That rule was made when no act was
+  known. Whether the Sens declaration earns one is an open owner decision; do
+  not add a rung without it.
 - Attendance figures are attributed to whoever publishes them, and where they
   disagree the gap stays: Villes Sanctuaires gives ~200,000 a year, the French
   Wikipedia ~300,000, neither states a method, and the dataset reconciles
@@ -54,7 +63,8 @@ there is no recognition act to date:
   so no source read here says who was cured and when. Named-beneficiary cures
   that circulate in the devotional literature are not in the dataset for the
   same reason — a cure that cannot carry a source naming who reported it and
-  when stays out.
+  when stays out. The Avallon cure is in because the archbishop's sentence is
+  printed in full.
 
 ## The event, as reported
 
@@ -71,18 +81,18 @@ statement about the children's accounts.
 ## The Church's judgments — two objects, two tracks
 
 **Track 1 — the apparition.** Bishop Philibert de Bruillard of Grenoble
-ordered a canonical investigation (commissions of clergy and theologians; the
-French Wikipedia gives 19 July 1847 for the opening and 13 December 1847 for
-the commission's favourable vote, both carried and both still flagged, the
-diocesan acts themselves not being reachable). On
+ordered a canonical investigation on 19 July 1847 (Northcote 1852, pp. 23–24);
+the commission's last session was on 13 December 1847 (the 1851 pastoral itself,
+Northcote and Ullathorne). On
 19 September 1851 — five years to the day — his doctrinal pronouncement
 declared that the apparition "bears within itself all the characteristics of
 truth" and that the faithful are justified in believing it. (The 1910
-Catholic Encyclopedia dates the declaration 16 November 1851, likely its
-publication in the diocese; recorded as a dateNote, not resolved.) His
+Catholic Encyclopedia dates the declaration 16 November 1851, the day the
+pastoral was read in the diocese's churches, per Rousselot's pilgrim manual.) His
 pastoral of 1 May 1852 decreed a sanctuary on the mountain and founded the
 Missionaries of Our Lady of La Salette; the cornerstone was laid 25 May 1852;
-his successor Ginoulhiac confirmed the judgment in 1855; the church became a
+his successor Ginoulhiac confirmed the judgment (1855 per the sanctuary, 1853
+per the congregation; both carried in `dateClaims`); the church became a
 minor basilica in 1879; in 2016 the Congregation for Divine Worship entered
 the celebration in France's proper calendar (19 September, optional memorial).
 This track has never been revoked.
@@ -115,9 +125,12 @@ Grenoble diocesan archives should collate them.
 
 **Track 2 — the expanded "secrets".** In July 1851 the children wrote their
 secrets (Maximin's letter dated 3 July, Mélanie's 6 July) and the sealed texts
-went to Pius IX via two envoys of the bishop — accounts differ on whether the
-carriers were canons Gerin and Rousselot or vicars-general Melin and
-Rousselot. Neither text was published; Maximin's never appeared at all.
+went to Pius IX, who received them on 18 July 1851, via two envoys of the bishop
+— Rousselot and Gerin per Ullathorne (1854), Melin and Rousselot per a later
+account. The Holy See published neither text, but both are in print: a version
+of Maximin's in seven points by 1873 (Zanetti), and the two 1851 letters in 2002
+(Laurentin and Corteville). Never write that Maximin's was never published; the
+1910 Catholic Encyclopedia said so and was overtaken.
 Mélanie's versions grew over the following decades, culminating in the booklet
 she published at Lecce on 15 November 1879 with the imprimatur of Bishop
 Salvatore Luigi Zola — far longer than anything attested for 1851, including
@@ -140,8 +153,8 @@ resolved.
 ## The seers, briefly
 
 - **Maximin Giraud** — unsettled later life (seminary studies, odd
-  employments), returned to Corps, died there 1 March 1875. His secret was
-  never published.
+  employments), returned to Corps, died there 1 March 1875. For his secret
+  see Track 2.
 - **Mélanie Calvat** — in and out of convents in France, England and Italy;
   protected in Italy by Bishop Zola of Lecce; author of the expanding secret
   texts; died at Altamura (southern Italy) in December 1904 — sources disagree
@@ -184,12 +197,11 @@ Recorded so the next pass does not rediscover them:
   about him and labelled as such.
 - **alpes-isere.com returned 403**, so the second attendance figure is cited to
   the French Wikipedia rather than to the departmental tourism board.
-- Four dates rest on the French Wikipedia alone and stay flagged: the opening of
-  the inquiry (19 July 1847), the commission's vote (13 December 1847), the
-  spring (21 September 1846) and the first reported cure (17 November 1846).
-  The diocesan archives of Grenoble would settle all four.
+- Two dates rest on the French Wikipedia alone and stay flagged: the spring
+  (21 September 1846) and the first reported cure (17 November 1846). The
+  diocesan archives of Grenoble would settle both.
 - **The 1879 consecration is a live disagreement, not an unverified date.** The
   French articles give 20 August, the English gives 21 August for the canonical
   coronation, and the congregation's own timeline gives 20–21 April, with
   18 August for the canonical approval of the Institute — a different act,
-  recorded here as a separate event. Only the year is treated as verified.
+  recorded here as a separate event (the Catholic Encyclopedia has May 1890). Only the year is treated as verified.
